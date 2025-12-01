@@ -1,0 +1,6 @@
+export default (req, res, next) => {
+
+	res.write('<h1>WELCOME NODE ViaintiChain</h1>');
+	res.end();
+
+};
